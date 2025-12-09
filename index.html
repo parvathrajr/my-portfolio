@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Website</title>
+
+    <style>
+        body {
+            background-color: #000;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ⭐ FIXED TRANSPARENT NAVBAR ⭐ */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 15px 10%;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            color: #00eaff;
+            font-size: 26px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 17px;
+            transition: 0.3s ease;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #00eaff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .home {
+            padding-top: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 120px 10% 60px;
+        }
+
+        #skills, 
+        #experience, 
+        #education {
+            padding: 60px 10%;
+        }
+
+        #skills { background: #0a0a0a; }
+        #experience { background: #0f0f0f; }
+        #education { background: #111; }
+
+        #skills h2,
+        #experience h2,
+        #education h2 {
+            font-size: 32px;
+            color: #00eaff;
+            margin-bottom: 20px;
+        }
+
+        .skills-content p,
+        .experience-content p,
+        .edu-content p {
+            font-size: 18px;
+            color: #ddd;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .skill-list li {
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .cert-images,
+        .edu-images {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .cert-images img,
+        .edu-images img {
+            width: 320px;
+            border-radius: 8px;
+            border: 2px solid #00eaff;
+        }
+
+        .edu-images img {
+            width: 350px;
+        }
+
+        .home-content h1 span {
+            color: #00eaff;
+        }
+
+        .btn {
+            background-color: #00eaff;
+            color: #000;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="logo"> RAJ R</a>
+
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="projects.html" target="_blank">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home">
+        <div class="home-img">
+            <img src="PARVATH.jpg" alt="">
+        </div>
+
+        <div class="home-content">
+            <h1>Hi, It's <span>PARVATHRAJ R</span></h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+
+            <p>
+                I am an AI & Machine Learning Engineer and Web Developer who enjoys building smart,
+                efficient, and user-friendly digital solutions.
+            </p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+            <!-- ⭐ Updated Hire Me Button ⭐ -->
+            <a href="contact.html" class="btn">Hire Me</a>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>My Skills & Certifications</h2>
+
+        <div class="skills-content">
+            <p>
+                Throughout my journey in technology, I have developed strong skills in programming,
+                database management, AI, and machine learning.
+            </p>
+
+            <ul class="skill-list">
+                <li><strong>Python</strong> – Core programming, OOP, automation, API work</li>
+                <li><strong>MongoDB</strong> – NoSQL concepts, CRUD operations, aggregation</li>
+                <li><strong>Oracle</strong> – SQL queries, stored procedures, database management</li>
+                <li><strong>AI & ML</strong> – Classification, regression, deep learning basics</li>
+            </ul>
+
+            <p>
+                These certifications helped me gain hands-on experience with tools, real datasets,
+                machine learning workflows, and backend database technologies.
+            </p>
+        </div>
+
+        <div class="cert-images">
+            <img src="python_cert.jpg" alt="Python Certificate">
+            <img src="mongodb_cert.jpg" alt="MongoDB Certificate">
+            <img src="mongodb_cert1.jpg" alt="MongoDB Certificate">
+            <img src="mongo.jpg" alt="MongoDB Certificate">
+            <img src="oracle_cert.jpg" alt="Oracle Certificate">
+            <img src="aiml_cert.jpg" alt="AI & ML Certificate">
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience">
+        <h2>My Experience</h2>
+
+        <div class="experience-content">
+            <p>
+                I am currently a fresher with 0 years of professional industry experience.
+            </p>
+
+            <p>
+                I focus on improving my skills every day and enjoy building projects
+                that reflect my knowledge and creativity.
+            </p>
+
+            <p>
+                I am eager to begin my professional journey and grow into a skilled
+                software engineer and AI developer.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+        <h2>My Education</h2>
+
+        <div class="edu-content">
+            <p>
+                I completed my Bachelor's degree at <strong>PES Institute of Advanced Management
+                Studies, Shivamogga</strong>.
+            </p>
+
+            <p>
+                I completed my MCA from <strong>Sapthagiri NPS University, Bangalore</strong>.
+            </p>
+
+            <p>
+                My educational journey built my passion for technology.
+            </p>
+        </div>
+
+        <div class="edu-images">
+            <img src="pesiams.jpg" alt="PES Institute of Advanced Management Studies">
+            <img src="sapthagiri1.jpg" alt="Sapthagiri NPS University Bangalore">
+        </div>
+    </section>
+
+    <!-- ⭐ Extra Projects Link Added Below Body ⭐ -->
+    <div style="text-align:center; margin: 50px;">
+        <a href="projects.html" target="_blank" class="btn">Projects</a>
+    </div>
+
+</body>
+<!-- Add this before the closing </body> tag -->
+
+<!-- FOOTER SECTION -->
+<footer style="background: #000; color: #fff; text-align: center; padding: 20px 10%; border-top: 1px solid rgba(255,255,255,0.1);">
+    <p>&copy; 2025 PARVATHRAJ R | <a href="mailto:parvathrajr@gmail.com" style="color: #00eaff; text-decoration: none;">parvathrajr@gmail.com</a></p>
+</footer>
+
+</html>

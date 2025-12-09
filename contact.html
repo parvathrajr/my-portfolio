@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<title>Contact Me</title>
+
+<style>
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+header a.logo {
+    font-size: 24px;
+    color: #b74b4b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+header nav a.active {
+    color: #b74b4b;
+}
+
+.contact-section {
+    padding: 100px 10%;
+}
+
+.contact-section h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.contact-section form {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #111;
+    color: white;
+    font-size: 16px;
+}
+
+.contact-section button {
+    width: 180px;
+    padding: 12px;
+    background: #b74b4b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.contact-section button:hover {
+    background: #8c3838;
+}
+
+.contact-box {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 20px 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 15px rgba(183, 75, 75, 0.5);
+    width: 260px;
+}
+
+.contact-box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #b74b4b;
+    font-weight: 600;
+}
+
+.contact-box p {
+    margin: 8px 0;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ddd;
+}
+
+.contact-box i {
+    color: #b74b4b;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">RAJ R</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Skills</a>
+        <a href="#">Education</a>
+        <a href="#">Experience</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<section class="contact-section">
+    <h1>Contact Me</h1>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<div class="contact-box">
+    <h3>PARVATH RAJ R</h3>
+    <p><i class="fa-solid fa-phone"></i> 8310191070</p>
+    <p><i class="fa-solid fa-envelope"></i> parvathrajr@gmail.com</p>
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event){
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    // Gmail web compose URL
+    const gmailURL = "https://mail.google.com/mail/?view=cm&fs=1" +
+        "&to=" + encodeURIComponent("parvathrajr@gmail.com") +
+        "&su=" + encodeURIComponent("Message from " + name) +
+        "&body=" + encodeURIComponent(
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n\n" +
+            "Message:\n" + message
+        );
+
+    // Open Gmail in a new tab
+    window.open(gmailURL, "_blank");
+});
+</script>
+
+</body>
+</html>
